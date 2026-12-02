@@ -178,7 +178,7 @@ html {
 :after,
 :before {
   box-sizing: border-box;
-  border: 1.5px solid red;
+  /* border: 1.5px solid red; */
 }
 
 body {
@@ -207,6 +207,7 @@ body {
   );
   margin: 0;
   padding: 0;
+  overflow-x: clip;
 }
 
 section {
@@ -249,7 +250,7 @@ h1 {
 
 h2 {
   font-family: Poppins;
-  font-size: var(--fs-lg);
+  font-size: var(--fs-xxl);
   font-weight: 400;
   color: inherit;
 }
@@ -545,9 +546,11 @@ hero {
     letter-spacing: 0.18px;
     right: -5px;
     bottom: 2em;
+    overflow-x: clip;
     .row {
       margin-block-end: 0.3em;
       position: relative;
+      width: 100dvw;
     }
     .text {
       align-items: center;
@@ -699,11 +702,10 @@ hero {
   .footer {
     width: 90%;
     background: none;
-    padding-inline: 12% 0;
+    padding-inline: 6% 0;
     .footer-logo {
       width: 70%;
       position: relative;
-      margin-inline: 5% 0;
       margin-block: 0 1em;
       height: 100px;
     }
@@ -733,7 +735,7 @@ hero {
       position: relative;
       flex-direction: column;
       align-items: flex-start;
-      margin-inline: 8%;
+      margin-inline: 4%;
       margin-block: 0 0.4em;
       h4 {
         margin-block: 0.2em 0.2em;
@@ -746,14 +748,14 @@ hero {
       }
     }
     .contact-us {
-      margin-inline: 8%;
-      margin-block: 0 2em;
+      margin-inline: 4%;
       width: 100%;
+      gap: 0.5em;
       .contact-row {
         display: flex;
         flex-direction: row;
         width: 90%;
-        margin-block: 0 0.4em;
+        margin-block: 0em;
         gap: 1em;
       }
     }
@@ -768,9 +770,16 @@ hero {
   }
 }
 
-.copy-terms {
-  margin-inline: 10% 0;
-  margin-block: 1em;
+.footer-sub {
+  font-size: 14px;
+  padding-inline: 1em;
+  margin-inline: 4%;
+  > * {
+    padding-inline: 0.2em;
+  }
+  .copy-terms {
+    margin-block: 1em;
+  }
 }
 
 @media screen and (min-width: 900px) {
@@ -1030,21 +1039,14 @@ hero {
     }
 
     .contact {
-      background: linear-gradient(
-        to right,
-        #1e1f50 0%,
-        #1e1f50 50%,
-        #3f3f50 80%,
-        #3e3d3d 100%
-      );
-      width: 50%;
       display: flex;
       position: relative;
       flex-direction: column;
       align-items: center;
       background: none;
+      width: 50%;
       padding-block: 2em 3em;
-      margin-block-end: 0;
+      margin-block: 2% 0;
       span {
         color: #50e3c2;
         font-family: Poppins;

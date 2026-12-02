@@ -273,8 +273,8 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
     
 <header class="header">
   <div class="header-logo">
-  <a href="/index.html" role="button" aria-details="Logo link to home page">
-    <svg aria-label="Logo" role="img"viewBox="0 0 367 91">
+  <a href="/index.html" aria-label="Logo link to home page">
+    <svg aria-label="Ink&Code Logo" role="img"viewBox="0 0 367 91">
       <use href="#logo" />
     </svg>
     </a>
@@ -307,12 +307,12 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
           </label>
           <ul class="submenu" role="menu">
             <div class="menu-title">
-            <span><small class="menu-eyebrow" aria-hidden="true">// design</small><a href='ink.html' refer='noreferer' role='menuitem'>Graphic Design</a></span>
+            <span><small class="menu-eyebrow" aria-hidden="true">// design</small><a href='ink.html' role='menuitem'>Graphic Design</a></span>
             </div>
             <div class="menu-items">
-              <li><a href="ink.html#branding" refer='noreferer' role="menuitem">Brand Design</a></li>
-              <li><a href="code.html" refer='noreferer' role="menuitem">Web Design</a></li>
-              <li><a href="ink.html#graphic-design" refer='noreferer' role="menuitem">Print Media</a></li>
+              <li><a href="ink.html#branding" role="menuitem">Brand Design</a></li>
+              <li><a href="code.html" role="menuitem">Web Design</a></li>
+              <li><a href="ink.html#graphic-design" role="menuitem">Print Media</a></li>
             </div>
           </ul>
         </li>
@@ -323,17 +323,17 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
           </label>
           <ul class="submenu">
           <div class="menu-title">
-            <span><small class="menu-eyebrow" aria-hidden="true">// dev</small><a href='code.html' refer='noreferer' role='menuitem'>Web Services</a></span>
+            <span><small class="menu-eyebrow" aria-hidden="true">// dev</small><a href='code.html' role='menuitem'>Web Services</a></span>
           </div>
             <div class="menu-items">
-              <li><a refer='noreferer' role='menuitem' href="code.html#development">Web Development</a></li>
-              <li><a refer='noreferer' role='menuitem' href="code.html#SEO">SEO & Performance</a></li>
-              <li><a refer='noreferer' role='menuitem' href="code.html#hosting">Web Hosting & Maintenance</a></li>
+              <li><a role='menuitem' href="code.html#development">Web Development</a></li>
+              <li><a role='menuitem' href="code.html#SEO">SEO & Performance</a></li>
+              <li><a role='menuitem' href="code.html#hosting">Web Hosting & Maintenance</a></li>
             </div>
           </ul>
         </li>
-        <li><a refer='noreferer' href="about.html">CTRL + Us</a></li>
-        <li><a refer='noreferer' role='menuitem' href="contact.html">Hit Us Up</a></li>
+        <li><a href="about.html">CTRL + Us</a></li>
+        <li><a href="contact.html">Hit Us Up</a></li>
   </ul>
 </nav>
 </div>
@@ -510,26 +510,30 @@ class Footer extends HTMLElement {
           </svg>
         </div>
         <div class="social">
-          <a href="https://www.facebook.com/people/InkCode-Digital-Studios/61595905455761/">
+          <a href="https://www.facebook.com/people/InkCode-Digital-Studios/61595905455761/" target="_blank"
+          referrer="noreferrer">
           <img src="../assets/facebook.svg" width="30px" alt="Facebook" role="button"/>
           </a>
           <!-- <img src="../assets/instagram.svg" width="30px" alt="Instagram"/> -->
+          <a href="https://www.linkedin.com/company/ink-code-digital-studio/home" target="_blank"
+          rel="noreferrer">
           <img src="../assets/linkedIn.svg" width="30px" alt="Linked In" role="button"/>
+          </a>
         </div>
         <nav class="nav-footer">
           <h4>SERVICES</h4>
           <ul aria-label="Services menu">
-            <li><a target="_blank" href="code.html">Web Design</a></li>
-            <li><a target="_blank" href="code.html#development">Web Development</a></li>
-            <li><a target="_blank" href="code.html#SEO">Search Engine Optimization (SEO)</a></li>
-            <li><a target="_blank" href="code.html#hosting">Web Hosting</a></li>
-            <li><a target="_blank" href="ink.html">Graphic Design</a></li>
+            <li><a target="_self" href="code.html">Web Design</a></li>
+            <li><a target="_self" href="code.html#development">Web Development</a></li>
+            <li><a target="_self" href="code.html#SEO">Search Engine Optimization (SEO)</a></li>
+            <li><a target="_self" href="code.html#hosting">Web Hosting</a></li>
+            <li><a target="_self" href="ink.html">Graphic Design</a></li>
           </ul>
           <h4>LINKS</h4>
           <ul aria-label="Links Menu">
-            <li><a target="_blank" href="code.html#pricing">Pricing</a></li>
-            <li><a target="_blank" href="about.html">About</a></li>
-            <li><a href="legal.html">Legal &amp; Privacy</a></li>
+            <li><a target="_self" href="code.html#pricing">Pricing</a></li>
+            <li><a target="_self" href="about.html">About</a></li>
+            <li></li>
           </ul>
         </nav>
         <section class="contact-us">
@@ -546,7 +550,15 @@ class Footer extends HTMLElement {
       </footer>
       
     </div>
-    <span class="copy-terms">&copy; 2026 Ink&Code. All rights reserved.</span>
+    <div class="footer-sub">
+    <span class="copy-terms">&copy; 2026 Ink&Code Design Studio. All rights reserved.</span>
+    <span>|</span>
+    <span>
+      <a href="legal.html">Legal &amp; Privacy</a>
+    </span>
+    </div>
+
+
 
     `;
   }

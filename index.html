@@ -25,15 +25,14 @@
     ****REMOVE FOR VITE BUNDLING****
     -->
     <link rel="stylesheet" href="./css/reset.css" as="style" />
-    <!-- <link
+    <link
       rel="preload"
       href="./css/load.css"
       as="style"
       fetchpriority="high"
       onload="this.onload=null;this.rel='stylesheet'"
     />
-    ****REMOVE FOR VITE BUNDLING****
-     -->
+    
     <noscript
       ><link rel="stylesheet" href="./css/load.css" as="style"
     /></noscript>
@@ -144,7 +143,7 @@
       </div>
 
       <section class="process">
-        <h2 class="section-watermark right">OUR<br />METHOD</h2>
+        <h2 class="section-watermark right">METHOD</h2>
         <section class="process-desc" id="collaborate">
           <div class="desc-content">
             <div class="row">
@@ -290,13 +289,13 @@
             <span class="city-name-sm">Asheville, NC</span>
           </div>
         </div>
-        <div class="row">
+        
           <a href="about.html" class="cta-btn" 
           role="button">
             <span class="button-text">Our Story</span>
             <span class="ellipse-overlay">➜</span>
           </a>
-        </div>
+        
       </section>
       
       <section class="regional-mobile">
@@ -332,10 +331,10 @@
         <span class="section-watermark right" aria-hidden="true">PRICE</span>
         <div class="section-eyebrow">// invest.in.your.brand</div>
         <h2>Affordable Doesn't Mean Ordinary.</h2>
-        <p class="pricing-lead">
+        <!-- <p class="pricing-lead">
           Our transparent pricing fits budgets of all sizes without cutting
           corners on quality.
-        </p>
+        </p> -->
 
         <div class="pricing-grid">
           <div class="pricing-card">
@@ -371,7 +370,10 @@
           </div>
         </div>
         <span class="caveat-accent">honest work, honest prices.</span>
-        <a href="code.html#pricing" class="cta-btn" target="_blank">
+        <a 
+          href="code.html#pricing" class="cta-btn"
+          rel="noopener"
+        >
           <span class="button-text">See Our Pricing</span>
           <span class="ellipse-overlay">&#x279C;</span>
         </a>
