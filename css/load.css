@@ -578,10 +578,10 @@ hero {
   .hero-img {
     position: absolute;
     height: 90%;
+    max-height: 550px;
     width: auto;
     right: 0;
     bottom: 0;
-    max-width: none;
   }
 }
 
