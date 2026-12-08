@@ -877,6 +877,7 @@ main {
   }
 
   .hero {
+    height: 70dvh;
     .hero-split {
       flex-direction: row;
     }
@@ -898,7 +899,7 @@ main {
     }
     .hero-text {
       left: 8%;
-      top: 50%;
+      top: 30%;
     }
     .hero-headline {
       font-size: var(--fs-h1);
