@@ -11,11 +11,11 @@
       display="swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="style" href="../css/reset.css" />
-    <link rel="stylesheet" href="../css/reset.css" as="style" />
+    <link rel="preload" as="style" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/reset.css" as="style" />
     <link
       rel="preload"
-      href="../css/load.css"
+      href="./css/load.css"
       as="style"
       fetchpriority="high"
       onload="
@@ -24,12 +24,12 @@
       "
     />
     <noscript>
-      <link rel="stylesheet" href="../css/load.css" as="style" />
+      <link rel="stylesheet" href="./css/load.css" as="style" />
     </noscript>
-    <link rel="stylesheet" href="../css/code.css" />
+    <link rel="stylesheet" href="./css/code.css" />
 
-    <script src="../components.js" type="text/javascript" defer></script>
-    <script src="../index.js" type="text/javascript" defer></script>
+    <script src="./components.js" type="module" defer></script>
+    <script src="./index.js" type="module" defer></script>
   </head>
 
   <body>
@@ -57,9 +57,9 @@
       <div class="hero-grain" aria-hidden="true"></div>
       <div class="hero-accent-bar" aria-hidden="true"></div>
       <div class="hero-text">
-        <p class="hero-eyebrow" aria-hidden="true">
+        <span class="hero-eyebrow" aria-hidden="true">
           // code.html → build_it.exe
-        </p>
+        </span>
         <h1 class="row">Code<span class="accent">_</span></h1>
         <div class="row">
           <h2 class="hero-sub">Where Ideas Go Live</h2>
@@ -148,12 +148,14 @@
         </div>
         <section class="pricing-table">
           <div class="tab-navigation">
-            <button class="tab-button" data-category="web">Web Plans</button>
+            <button class="tab-button" data-category="web">
+              <span>Web Plans</span>
+            </button>
             <button class="tab-button" data-category="ecommerce">
-              E-Commerce
+              <span>E-Commerce</span>
             </button>
             <button class="tab-button" data-category="maintenance">
-              Maintenance
+              <span>Maintenance</span>
             </button>
           </div>
           <div class="main-content">
@@ -186,7 +188,7 @@
           </div>
         </section>
       </section>
-      <div class="quote-splash">
+      <section class="quote-splash">
         <span class="quote">
           “Design without function is noise. Function without design is static.”
         </span>
@@ -195,7 +197,7 @@
           loading="lazy"
           src="../assets/wavesObliqPurple.svg"
         />
-      </div>
+      </section>
 
       <section class="SEO" id="SEO">
         <div class="section-label">// under the hood</div>
@@ -255,6 +257,132 @@
                 >
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+      <section class="hosting" id="hosting">
+        <img
+          class="hosting-waves"
+          loading="lazy"
+          src="../assets/wavesObliqGreen.svg"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="hosting-inner">
+          <div class="section-label">// keep.it.running</div>
+          <h2 class="section-title">
+            Hosting &amp; Maintenance: We Keep The
+            <span class="outline">Lights</span> <span class="teal">On.</span>
+          </h2>
+          <p>
+            Launch day is the starting line, not the finish. We host your site,
+            patch it, back it up, and keep watch, so you can run your business
+            instead of babysitting a server.
+          </p>
+
+          <div class="status-board">
+            <div class="status-bar">
+              <span class="status-path">status --site=yours.com</span>
+              <span class="status-live">
+                <span class="status-dot" aria-hidden="true"></span>all systems
+                go
+              </span>
+            </div>
+
+            <ul class="status-grid">
+              <li class="status-tile">
+                <div class="tile-top">
+                  <span class="tile-num">01/</span>
+                  <span class="tile-flag">hosting</span>
+                </div>
+                <h3 class="tile-title">
+                  Hosting Handled<span class="slash">/</span>
+                </h3>
+                <p class="tile-desc">
+                  Fast, secure servers set up and run by us. Shared or fully
+                  managed, depending on your plan.
+                </p>
+              </li>
+              <li class="status-tile">
+                <div class="tile-top">
+                  <span class="tile-num">02/</span>
+                  <span class="tile-flag">updates</span>
+                </div>
+                <h3 class="tile-title">
+                  Updates On Schedule<span class="slash">/</span>
+                </h3>
+                <p class="tile-desc">
+                  Core, plugin, and CMS updates applied for you, monthly to
+                  weekly. No surprise breakages.
+                </p>
+              </li>
+              <li class="status-tile">
+                <div class="tile-top">
+                  <span class="tile-num">03/</span>
+                  <span class="tile-flag">backups</span>
+                </div>
+                <h3 class="tile-title">
+                  Backups On Autopilot<span class="slash">/</span>
+                </h3>
+                <p class="tile-desc">
+                  Regular snapshots of your whole site. Something breaks? We
+                  roll it back.
+                </p>
+              </li>
+              <li class="status-tile">
+                <div class="tile-top">
+                  <span class="tile-num">04/</span>
+                  <span class="tile-flag">uptime</span>
+                </div>
+                <h3 class="tile-title">
+                  Eyes On Uptime<span class="slash">/</span>
+                </h3>
+                <p class="tile-desc">
+                  We hear about downtime before your customers do. Daily checks
+                  or 24/7 monitoring.
+                </p>
+              </li>
+              <li class="status-tile">
+                <div class="tile-top">
+                  <span class="tile-num">05/</span>
+                  <span class="tile-flag">security</span>
+                </div>
+                <h3 class="tile-title">
+                  Locked Down<span class="slash">/</span>
+                </h3>
+                <p class="tile-desc">
+                  Security that scales with your plan, from the basics to
+                  advanced hardening. Bad actors stay out.
+                </p>
+              </li>
+              <li class="status-tile">
+                <div class="tile-top">
+                  <span class="tile-num">06/</span>
+                  <span class="tile-flag">support</span>
+                </div>
+                <h3 class="tile-title">
+                  Humans On Call<span class="slash">/</span>
+                </h3>
+                <p class="tile-desc">
+                  Real support from the people who built your site. No ticket
+                  black holes.
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hosting-cta">
+            <a
+              href="#pricing"
+              class="cta-btn cta-btn--ghost"
+              data-pricing-tab="maintenance"
+            >
+              <span class="button-text">Compare Plans</span>
+              <span class="ellipse-overlay"> &#x279C; </span>
+            </a>
+            <span class="hosting-from">
+              plans from <span data-maintenance-from>$79/mo</span>
+            </span>
           </div>
         </div>
       </section>

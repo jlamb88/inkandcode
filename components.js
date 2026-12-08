@@ -273,8 +273,8 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
     
 <header class="header">
   <div class="header-logo">
-  <a href="/index.html" role="button" aria-details="Logo link to home page">
-    <svg aria-label="Logo" role="img"viewBox="0 0 367 91">
+  <a href="/index.html" aria-label="Logo link to home page">
+    <svg aria-label="Ink&Code Logo" role="img" viewBox="0 0 367 91">
       <use href="#logo" />
     </svg>
     </a>
@@ -293,10 +293,9 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
       <span></span>
     </label>
     <div class="nav-overlay"></div>
-    <nav class="navbar" role="navigation
-    ">
+    <nav class="navbar" role="navigation">
       <svg class="mini-logo">
-        <use href="assets/logos.svg#miniLogo">
+        <use href="assets/logos.svg#miniLogo"></use>
       </svg>
       <ul class="nav-items">
         <li class="has-submenu">
@@ -307,12 +306,12 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
           </label>
           <ul class="submenu" role="menu">
             <div class="menu-title">
-            <span><small class="menu-eyebrow" aria-hidden="true">// design</small><a href='ink.html' refer='noreferer' role='menuitem'>Graphic Design</a></span>
+            <span><small class="menu-eyebrow" aria-hidden="true">// design</small><a href='ink.html' role='menuitem'>Graphic Design</a></span>
             </div>
             <div class="menu-items">
-              <li><a href="ink.html#branding" refer='noreferer' role="menuitem">Brand Design</a></li>
-              <li><a href="code.html" refer='noreferer' role="menuitem">Web Design</a></li>
-              <li><a href="ink.html#graphic-design" refer='noreferer' role="menuitem">Print Media</a></li>
+              <li><a href="ink.html#services" role="menuitem">Brand Design</a></li>
+              <li><a href="code.html" role="menuitem">Web Design</a></li>
+              <li><a href="ink.html#services" role="menuitem">Print Media</a></li>
             </div>
           </ul>
         </li>
@@ -323,22 +322,22 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
           </label>
           <ul class="submenu">
           <div class="menu-title">
-            <span><small class="menu-eyebrow" aria-hidden="true">// dev</small><a href='code.html' refer='noreferer' role='menuitem'>Web Services</a></span>
+            <span><small class="menu-eyebrow" aria-hidden="true">// dev</small><a href='code.html' role='menuitem'>Web Services</a></span>
           </div>
             <div class="menu-items">
-              <li><a refer='noreferer' role='menuitem' href="code.html#development">Web Development</a></li>
-              <li><a refer='noreferer' role='menuitem' href="code.html#SEO">SEO & Performance</a></li>
-              <li><a refer='noreferer' role='menuitem' href="code.html#hosting">Web Hosting & Maintenance</a></li>
+              <li><a role='menuitem' href="code.html#development">Web Development</a></li>
+              <li><a role='menuitem' href="code.html#SEO">SEO & Performance</a></li>
+              <li><a role='menuitem' href="code.html#hosting">Web Hosting & Maintenance</a></li>
             </div>
           </ul>
         </li>
-        <li><a refer='noreferer' href="about.html">CTRL + Us</a></li>
-        <li><a refer='noreferer' role='menuitem' href="contact.html">Hit Us Up</a></li>
+        <li><a href="about.html">CTRL + Us</a></li>
+        <li><a href="contact.html">Hit Us Up</a></li>
   </ul>
 </nav>
 </div>
 
-    </header>
+</header>
 
 <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
 
@@ -353,7 +352,7 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
         </button>
         <ul class="mobile-submenu">
           <li><a href="ink.html">Graphic Design</a></li>
-          <li><a href="ink.html#branding">Brand Design</a></li>
+          <li><a href="ink.html#services">Brand Design</a></li>
           <li><a href="code.html">Web Design</a></li>
           <li><a href="ink.html#graphic-design">Print Media</a></li>
         </ul>
@@ -366,8 +365,8 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
         <ul class="mobile-submenu">
           <li><a href="code.html">Web Services</a></li>
           <li><a href="code.html#development">Web Development</a></li>
-          <li><a href="code.html/#SEO">SEO &amp; Performance</a></li>
-          <li><a href="code.html/#hosting">Web Hosting &amp; Maintenance</a></li>
+          <li><a href="code.html#SEO">SEO &amp; Performance</a></li>
+          <li><a href="code.html#hosting">Web Hosting &amp; Maintenance</a></li>
         </ul>
       </li>
 
@@ -463,6 +462,8 @@ class Footer extends HTMLElement {
   }
 
   connectedCallback() {
+    // A <script> inside innerHTML never runs, so set the flag the form handlers use here
+    window.submitted = false;
     this.innerHTML = `
     <div class="footer-wrapper">
       <img class="waves" src="../assets/wavesObliqPurple.svg" alt="" width="100%"
@@ -472,7 +473,6 @@ class Footer extends HTMLElement {
           <span>Get In Touch</span>
           <h3>Ready To Collaborate?</h3>
         </div>
-        <script type="text/javascript"> var submitted=false</script>
         <iframe
           name="hiddenSubmit"
           id="hiddenSubmit"
@@ -497,7 +497,7 @@ class Footer extends HTMLElement {
             <option value="Updating My Website">Updating My Website</option>
             <option value="Improving My Searches">Improving My Searches</option>
             <option value="Designing Something Pretty">Designing Something Pretty</option>
-            <option value="Hosting and Maintaining My Website">Hosting and Maintaining My Website</select>
+            <option value="Hosting and Maintaining My Website">Hosting and Maintaining My Website</option>
           </select>
           <textarea name="entry.1389680958" placeholder="Your Message or Questions"></textarea>
           <button type="submit">Submit</button>
@@ -505,35 +505,41 @@ class Footer extends HTMLElement {
       </section>
       <footer class="footer">
         <div class="footer-logo">
-          <svg alt="Logo">
+          <svg role="img" aria-label="Ink&amp;Code logo">
             <use href="#logo"></use>
           </svg>
         </div>
         <div class="social">
+          <a href="https://www.facebook.com/people/InkCode-Digital-Studios/61595905455761/" target="_blank"
+          rel="noreferrer">
           <img src="../assets/facebook.svg" width="30px" alt="Facebook" role="button"/>
+          </a>
           <!-- <img src="../assets/instagram.svg" width="30px" alt="Instagram"/> -->
+          <a href="https://www.linkedin.com/company/ink-code-digital-studio/home" target="_blank"
+          rel="noreferrer">
           <img src="../assets/linkedIn.svg" width="30px" alt="Linked In" role="button"/>
+          </a>
         </div>
         <nav class="nav-footer">
           <h4>SERVICES</h4>
           <ul aria-label="Services menu">
-            <li><a target="_blank" href="code.html">Web Design</a></li>
-            <li><a target="_blank" href="code.html#development">Web Development</a></li>
-            <li><a target="_blank" href="code.html#SEO">Search Engine Optimization (SEO)</a></li>
-            <li><a target="_blank" href="code.html#hosting">Web Hosting</a></li>
-            <li><a target="_blank" href="ink.html">Graphic Design</a></li>
+            <li><a target="_self" href="code.html">Web Design</a></li>
+            <li><a target="_self" href="code.html#development">Web Development</a></li>
+            <li><a target="_self" href="code.html#SEO">Search Engine Optimization (SEO)</a></li>
+            <li><a target="_self" href="code.html#hosting">Web Hosting</a></li>
+            <li><a target="_self" href="ink.html">Graphic Design</a></li>
           </ul>
           <h4>LINKS</h4>
           <ul aria-label="Links Menu">
-            <li><a target="_blank" href="code.html#pricing">Pricing</a></li>
-            <li><a target="_blank" href="about.html">About</a></li>
-            <li><a href="legal.html">Legal &amp; Privacy</a></li>
+            <li><a target="_self" href="code.html#pricing">Pricing</a></li>
+            <li><a target="_self" href="about.html">About</a></li>
+            <li></li>
           </ul>
         </nav>
         <section class="contact-us">
           <div class="contact-row">
             <img src="../assets/email.svg" width="30px" alt="" />
-          <a href=mailto:"info@inkandcodestudio.com">info@inkandcodestudio.com</a>
+          <a href="mailto:info@inkandcodestudio.com">info@inkandcodestudio.com</a>
           </div>
           <div class="contact-row">
             <img src="../assets/phone.svg" width="30px" alt="">
@@ -544,7 +550,15 @@ class Footer extends HTMLElement {
       </footer>
       
     </div>
-    <span class="copy-terms">&copy; 2026 Ink&Code. All rights reserved.</span>
+    <div class="footer-sub">
+    <span class="copy-terms">&copy; 2026 Ink&Code Design Studio. All rights reserved.</span>
+    <span>|</span>
+    <span>
+      <a href="legal.html">Legal &amp; Privacy</a>
+    </span>
+    </div>
+
+
 
     `;
   }
@@ -563,36 +577,38 @@ const DATA = {
       "Web Design",
       "Responsive Design",
       "Form Submissions",
+      "ADA Compliant",
       "CMS Integration",
       "Social Media Integration",
       "SEO Analytics",
       "Third Party Interactions",
-      "Monthly Maintenance"
+      "Monthly Maintenance",
+      "Accessibility Plugin"
     ],
     plans: [
       {
         name: "Launch",
         price: "$750",
         theme: "launch",
-        values: ["3", "Minimal", "Mobile First", "2", "X", "X", "X", "X", "1 month"]
+        values: ["3", "Minimal", "Mobile First", "2", "X", "X", "X", "X", "X", "1 month", "+$500"]
       },
       {
         name: "Liftoff",
         price: "$1250",
         theme: "liftoff",
-        values: ["5", "Basic", "Fluid", "4", "Standard", "✔", "X", "", "3 months"]
+        values: ["5", "Basic", "Fluid", "4", "✔", "Standard", "✔", "X", "", "3 months", "+$500"]
       },
       {
         name: "Orbit",
         price: "$2499",
         theme: "orbit",
-        values: ["8", "Custom", "Adaptive", "6", "Custom", "✔", "✔", "2", "3 months"]
+        values: ["8", "Custom", "Adaptive", "6", "✔", "Custom", "✔", "✔", "2", "3 months", "+$250"]
       },
       {
         name: "Planetary",
         price: "$3900",
         theme: "planetary",
-        values: ["15", "Bespoke", "Full Responsive", "10", "Advanced", "✔", "✔", "4", "6 months"]
+        values: ["15", "Bespoke", "Full Responsive", "10", "✔", "Advanced", "✔", "✔", "4", "6 months", "✔"]
       }
     ]
   },
@@ -631,6 +647,7 @@ const DATA = {
       "Hosting",
       "Updates",
       "Backups",
+      "Wordpress/CMS",
       "Uptime Monitoring",
       "Security",
       "Support Response"
@@ -638,25 +655,27 @@ const DATA = {
     plans: [
       {
         name: "Standby",
-        price: "$39/mo",
+        price: "$79/mo",
         theme: "launch",
-        values: ["Shared", "Monthly", "Monthly", "X", "Basic", "72 hr"]
+        values: ["Shared", "Monthly", "Weekly", "X", "X", "Basic", "72 hr"]
       },
       {
         name: "Autopilot",
-        price: "$89/mo",
+        price: "$109/mo",
         theme: "orbit",
-        values: ["Shared", "Bi-Weekly", "Weekly", "✔", "Standard", "48 hr"]
+        values: ["Shared", "Bi-Weekly", "Daily", "✔", "Daily", "Standard", "48 hr"]
       },
       {
-        name: "Mission Control",
-        price: "$179/mo",
+        name: "Zoom",
+        price: "$149/mo",
         theme: "planetary",
-        values: ["Managed", "Weekly", "Daily", "✔ 24/7", "Advanced", "24 hr"]
+        values: ["Managed", "Weekly", "Daily", "✔", "24/7", "Advanced", "24 hr"]
       }
     ]
   }
 };
+
+/* ---------- DOM ---------- */
 
 const track = document.querySelector(".pricing-track");
 const tabs = document.querySelectorAll(".tab-button");
@@ -669,7 +688,21 @@ const rightArrow = document.querySelector(".navigation-arrow.right");
 
 let activeCategory = "web";
 let startIndex = 0;
-let VISIBLE_COUNT = 2; // can be adjusted dynamically later if needed
+let VISIBLE_COUNT = 2; // recalculated from the CSS on every render
+
+/* ---------- Visible count ----------
+   The CSS breakpoints in css/code.css own the column count
+   (--visible: 2 by default, 3 at 900px, 4 at 1280px).
+   Read that value, then cap it at the number of plans so a
+   category with 3 plans never leaves an empty 4th column. */
+
+function getVisibleCount(total) {
+  // Drop any inline value set on a previous render so we read the breakpoint value
+  track.style.removeProperty("--visible");
+  const v = parseInt(getComputedStyle(track).getPropertyValue("--visible"), 10);
+  const fromCss = Number.isFinite(v) && v > 0 ? v : 2;
+  return Math.max(1, Math.min(fromCss, total));
+}
 
 /* ---------- Render ---------- */
 
@@ -678,12 +711,13 @@ function render() {
   startIndex = 0;
 
   // Sidebar
-  titleEl.textContent = data.title;
-  descEl.textContent = data.description;
-
-  featureList.innerHTML = data.features
-    .map(f => `<span>${f}</span>`)
-    .join("");
+  if (titleEl) titleEl.textContent = data.title;
+  if (descEl) descEl.textContent = data.description;
+  if (featureList) {
+    featureList.innerHTML = data.features
+      .map(f => `<div class="wrapper"><span>${f}</span></div>`)
+      .join("");
+  }
 
   renderCards();
 }
@@ -691,40 +725,27 @@ function render() {
 function renderCards() {
   const cards = DATA[activeCategory].plans;
 
-  track.innerHTML = "";
+  VISIBLE_COUNT = getVisibleCount(cards.length);
+  track.style.setProperty("--visible", VISIBLE_COUNT);
 
-  const visible = cards.slice(
-    startIndex,
-    startIndex + VISIBLE_COUNT
-  );
+  // Keep the window valid after a resize or tab change
+  startIndex = Math.max(0, Math.min(startIndex, cards.length - VISIBLE_COUNT));
 
-  visible.forEach(plan => {
-    track.insertAdjacentHTML("beforeend", createCard(plan));
-  });
+  const visible = cards.slice(startIndex, startIndex + VISIBLE_COUNT);
+  track.innerHTML = visible.map(createCard).join("");
 
   updateNavButtons(cards.length);
 }
 
 function updateNavButtons(total) {
-  if (startIndex === 0) {
-    leftArrow.classList.add("hidden")
-  }
-  else {
-    leftArrow.classList.remove("hidden")
-  }
-  if (startIndex + VISIBLE_COUNT >= total) {
-    rightArrow.classList.add("hidden")
-  }
-  else {
-    rightArrow.classList.remove("hidden")
-  }
-  console.log(startIndex)
+  if (leftArrow) leftArrow.classList.toggle("hidden", startIndex === 0);
+  if (rightArrow) rightArrow.classList.toggle("hidden", startIndex + VISIBLE_COUNT >= total);
 }
 
 /* ---------- Card Builder ---------- */
 
 function createCard(plan) {
-  const features = DATA[activeCategory].features
+  const features = DATA[activeCategory].features;
   return `
     <div class="pricing-card">
       <div class="card-header ${plan.theme}">
@@ -743,49 +764,80 @@ function createCard(plan) {
       <div class="card-values">
         ${plan.values
       .map((value, index) => {
-        const label = features[index]
+        const label = features[index];
         return `
             <div class="wrapper">
               <span aria-label="${label}">${value}</span>
             </div>
-          `})
+          `;
+      })
       .join("")}
       </div>
     </div>
   `;
 }
 
-/* ---------- Navigation ---------- */
+/* ---------- Wire up (only on pages that have the pricing table) ----------
+   components.js loads on every page, but only code.html has .pricing-track. */
 
-leftArrow.addEventListener("click", () => {
-  if (startIndex === 0) return;
-  startIndex -= 1;
-  renderCards();
-});
+if (track) {
+  /* Navigation */
+  if (leftArrow) {
+    leftArrow.addEventListener("click", () => {
+      if (startIndex === 0) return;
+      startIndex -= 1;
+      renderCards();
+    });
+  }
 
-rightArrow.addEventListener("click", () => {
-  const total = DATA[activeCategory].plans.length;
-  if (startIndex + VISIBLE_COUNT >= total) return;
-  startIndex += 1;
-  renderCards();
-});
+  if (rightArrow) {
+    rightArrow.addEventListener("click", () => {
+      const total = DATA[activeCategory].plans.length;
+      if (startIndex + VISIBLE_COUNT >= total) return;
+      startIndex += 1;
+      renderCards();
+    });
+  }
 
-/* ---------- Tabs ---------- */
-
-tabs.forEach(btn => {
-  btn.addEventListener("click", () => {
-    activeCategory = btn.dataset.category;
-    startIndex = 0;
-    render();
+  /* Tabs */
+  tabs.forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeCategory = btn.dataset.category;
+      render();
+    });
   });
-});
 
-/* ---------- Resize ---------- */
+  /* Links that open a pricing tab (e.g. the "Compare Plans" CTA in #hosting) */
+  document.querySelectorAll("[data-pricing-tab]").forEach(link => {
+    link.addEventListener("click", () => {
+      const tab = document.querySelector(
+        `.tab-button[data-category="${link.dataset.pricingTab}"]`
+      );
+      if (tab) tab.click();
+    });
+  });
 
-window.addEventListener("resize", () => {
-  renderCards();
-});
+  /* Keep the "plans from" price in #hosting in step with DATA.maintenance */
+  const fromEl = document.querySelector("[data-maintenance-from]");
+  if (fromEl && DATA.maintenance.plans.length) {
+    fromEl.textContent = DATA.maintenance.plans[0].price;
+  }
 
-/* ---------- Init ---------- */
+  /* Resize: re-render only when the column count actually changes */
+  let resizeFrame = null;
+  window.addEventListener("resize", () => {
+    if (resizeFrame) return;
+    resizeFrame = requestAnimationFrame(() => {
+      resizeFrame = null;
+      const total = DATA[activeCategory].plans.length;
+      if (getVisibleCount(total) !== VISIBLE_COUNT) {
+        renderCards();
+      } else {
+        track.style.setProperty("--visible", VISIBLE_COUNT);
+      }
+    });
+  });
 
-render();
+  /* Init */
+  render();
+}
