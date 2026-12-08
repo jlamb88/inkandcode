@@ -64,73 +64,39 @@
   z-index: 4;
   pointer-events: none;
 }
-/* Large ghosted watermark — navy tint on light backgrounds */
-.headline {
-  .section-watermark {
-    position: absolute;
-    top: 0;
-    left: -2%;
-    font-family: "Raleway", sans-serif;
-    font-weight: 800;
-    font-size: clamp(6rem, 12vw, 16rem);
-    line-height: 1;
-    letter-spacing: -0.05em;
-    color: rgba(30, 31, 80, 0.04);
-    white-space: nowrap;
-    pointer-events: none;
-    user-select: none;
-    z-index: 0;
-  }
-  .section-watermark.right {
-    left: auto;
-    right: -2%;
-  }
-  .watermark-num {
-    position: relative;
-    top: 200px;
-    font-family: "Raleway", sans-serif;
-    font-weight: 800;
-    letter-spacing: -0.06em;
-    font-size: clamp(6rem, 22vw, 20rem);
-    line-height: 0.85;
-    background: linear-gradient(
-      135deg,
-      rgba(80, 227, 194, 0.14) 0%,
-      rgba(80, 227, 194, 0.02) 100%
-    );
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-}
-/* Caveat handwritten accent */
-.caveat-accent {
-  font-family: "Caveat", cursive;
-  font-size: 2.6rem;
-  font-weight: 500;
-  color: var(--teal);
-  display: block;
-  margin-bottom: 0.8rem;
-}
-
-/* Teal slash punctuation */
-.slash-accent {
-  color: var(--teal);
-}
-
-/* Slash divider strip between sections */
-.slash-divider {
+.section-watermark {
+  position: absolute;
+  top: 0;
+  left: -2%;
   font-family: "Raleway", sans-serif;
   font-weight: 800;
-  font-size: clamp(4rem, 6vw, 6rem);
+  font-size: clamp(6rem, 12vw, 16rem);
   line-height: 1;
-  letter-spacing: -0.04em;
-  color: rgba(30, 31, 80, 0.055);
-  text-align: center;
-  overflow: hidden;
+  letter-spacing: -0.05em;
+  color: rgba(30, 31, 80, 0.04);
+  white-space: nowrap;
   pointer-events: none;
   user-select: none;
+  z-index: 0;
 }
+
+.watermark-num {
+  font-family: "Raleway", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  font-size: clamp(6rem, 22vw, 20rem);
+  line-height: 0.85;
+  background: linear-gradient(
+    135deg,
+    rgba(80, 227, 194, 0.14) 0%,
+    rgba(80, 227, 194, 0.02) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Large ghosted watermark — navy tint on light backgrounds */
 
 /* Scroll-reveal */
 .reveal {
@@ -390,77 +356,79 @@ main {
 
 /* ─── 01  HEADLINE ──────────────────────────────────────────────── */
 .headline {
-  overflow: hidden;
-  margin-block: 1em 4em;
-}
-.headline-inner {
-  display: flex;
-  flex-direction: column;
-  margin-block: 1.5em 0;
-  gap: 0.3em;
-  .outline-text {
-    font-weight: 600;
+  overflow: clip;
+  margin-block: 1em 2em;
+  .section-watermark {
+    font-size: clamp(6rem, 10vw, 12rem);
+    .right {
+      left: auto;
+      right: -2%;
+    }
+  }
+
+  /* Caveat handwritten accent */
+  .caveat-accent {
+    font-family: "Caveat", cursive;
+    font-size: 2.6rem;
+    font-weight: 500;
+    color: var(--teal);
+    display: block;
+    margin-bottom: 0.8rem;
+  }
+
+  /* Teal slash punctuation */
+  .slash-accent {
+    color: var(--teal);
+  }
+
+  /* Slash divider strip between sections */
+  .slash-divider {
+    font-family: "Raleway", sans-serif;
+    font-weight: 800;
+    font-size: clamp(4rem, 6vw, 6rem);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: rgba(30, 31, 80, 0.055);
+    text-align: center;
+    margin-block: 0.8em 0;
+    pointer-events: none;
+    user-select: none;
+  }
+  h2 {
+    margin-block: 0.3em 0;
+    margin-inline: 0.5em;
     font-size: var(--fs-xxl);
+    line-height: 36px;
+  }
+  .headline-inner {
+    display: flex;
+    flex-direction: column;
+    margin-block: 1.5em 0;
+    gap: 0.3em;
+    .outline-text {
+      font-weight: 600;
+      font-size: var(--fs-xxxl);
+    }
+  }
+
+  .headline-right p {
+    max-width: 700px;
+    font-weight: 300;
+  }
+
+  .watermark-num {
+    position: absolute;
+    right: -1%;
+    bottom: 35%;
+    display: flex;
+    align-items: flex-end;
+    gap: 1.5rem;
+    line-height: 0.85;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
   }
 }
-.headline-inner h2 {
-  margin-block: 0.3em 0;
-  margin-inline: 0.5em;
-  font-size: var(--fs-xxl);
-  line-height: 36px;
-}
-.headline-right p {
-  max-width: 700px;
-  font-weight: 300;
-}
-
-.headline-signature {
-  position: absolute;
-  right: -1%;
-  bottom: 15%;
-  display: flex;
-  align-items: flex-end;
-  gap: 1.5rem;
-  line-height: 0.85;
-  pointer-events: none;
-  user-select: none;
-  z-index: 0;
-}
-.headline-signature .hs-num {
-  font-family: "Raleway", sans-serif;
-  font-weight: 800;
-  letter-spacing: -0.06em;
-  font-size: clamp(12rem, 28vw, 36rem);
-  line-height: 0.85;
-  background: linear-gradient(
-    135deg,
-    rgba(80, 227, 194, 0.14) 0%,
-    rgba(80, 227, 194, 0.02) 100%
-  );
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-.headline-signature .hs-inline {
-  display: flex;
-  align-items: baseline;
-  gap: 0.8rem;
-  padding-bottom: clamp(2rem, 5vw, 5rem);
-}
-.headline-signature .hs-amp {
-  font-family: "Caveat", cursive;
-  font-weight: 600;
-  font-size: clamp(3.5rem, 7vw, 6.5rem);
-  color: rgba(80, 227, 194, 0.3);
-}
-.headline-signature .hs-brand {
-  font-family: "Raleway", sans-serif;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
-  color: rgba(30, 31, 80, 0.12);
-}
-
 /* ─── 02  SERVICES ──────────────────────────────────────────────── */
 
 .services {
@@ -479,8 +447,8 @@ main {
   }
   .watermark-num {
     position: absolute;
-    top: 260px;
-    left: 0px;
+    top: 230px;
+    right: -25px;
   }
   .services-grid {
     display: grid;
@@ -614,11 +582,23 @@ main {
 
 /* ─── 03  DESIGN ────────────────────────────────────────────────── */
 .design {
+  position: relative;
   margin-block: 2em 0;
+  .watermark-num {
+    position: absolute;
+    right: -8%;
+    top: 2%;
+    display: flex;
+    align-items: flex-end;
+    line-height: 0.85;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+  }
   .quote-block {
     position: relative;
     margin-block: 3em 2em;
-    padding: 3rem 4rem;
+    padding: 2rem 4rem;
     border-left: 3px solid var(--teal);
     border-radius: 0 8px 8px 0;
     background: var(--surface);
@@ -649,11 +629,11 @@ main {
     position: relative;
     z-index: 1;
     font-family: "Nunito", sans-serif;
-    font-size: clamp(2.2rem, 4vw, 3.8rem);
+    font-size: clamp(3.2rem, 6vw, 4.8rem);
     font-style: italic;
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: -0.02em;
+    font-weight: 700;
+    line-height: 0.9;
+    letter-spacing: -0.8px;
     color: var(--text-head);
   }
 
@@ -861,6 +841,7 @@ main {
   z-index: 1;
   /* Push content below the fade strip so text appears in full navy */
   padding-block: 4em 1em;
+  margin-block: 0em;
 }
 .closing-headline {
   font-size: clamp(4rem, 8vw, 9rem);
@@ -871,7 +852,7 @@ main {
 /* Footer sits above dark-end background */
 .full-footer {
   .contact {
-    h2 {
+    h3 {
       display: none;
     }
   }
@@ -939,12 +920,12 @@ main {
     h2,
     .outline-text {
       font-size: var(--fs-h2);
-      line-height: 64px;
+      line-height: 48px;
     }
   }
 
   .slash-divider {
-    margin-block: 2.5em 1em;
+    margin-block: 1.2em 1em;
     letter-spacing: 1.5rem;
   }
   .services {
@@ -953,7 +934,7 @@ main {
     }
     .watermark-wrap {
       right: 30%;
-      top: 225px;
+      bottom: -35px;
     }
   }
   .cta-band {
@@ -999,6 +980,9 @@ main {
     .quote-mark.right {
       bottom: -10rem;
     }
+    .watermark-num {
+      top: 16%;
+    }
     .design-intro {
       font-size: var(--fs-md);
       margin-inline: 10%;
@@ -1033,6 +1017,7 @@ main {
     }
     h2 {
       font-size: var(--fs-xxxl);
+      padding-block: 0.5em 0;
     }
   }
 

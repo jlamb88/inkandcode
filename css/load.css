@@ -702,7 +702,7 @@ hero {
   .footer {
     width: 90%;
     background: none;
-    padding-inline: 6% 0;
+    padding-inline: 8% 0;
     .footer-logo {
       width: 70%;
       position: relative;
@@ -1133,20 +1133,22 @@ hero {
         margin-inline: 0.5em auto;
         padding: 0.2em;
       }
-    }
-
-    .contact-row {
-      position: relative;
-      display: flex;
-      flex-direction: row;
-      padding: 0.5em;
-      img {
-        margin-inline-end: 0.3em;
+      .contact-us {
+        gap: 0em;
+      }
+      .contact-row {
+        position: relative;
+        display: flex;
+        flex-direction: row;
+        padding: 0.3em;
+        img {
+          margin-inline-end: 0.3em;
+        }
       }
     }
-  }
-  .copy-terms {
-    margin-inline: 10% 0;
-    margin-block: 1em;
+    .copy-terms {
+      margin-inline: 10% 0;
+      margin-block: 1em;
+    }
   }
 } /* close desktop */
