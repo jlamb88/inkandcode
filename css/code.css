@@ -867,6 +867,18 @@ hero {
   }
 }
 
+@keyframes status-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(80, 227, 194, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(80, 227, 194, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(80, 227, 194, 0);
+  }
+}
+
 .hosting {
   position: relative;
   width: 100vw;
@@ -945,17 +957,6 @@ hero {
     background: var(--teal);
     box-shadow: 0 0 0 0 var(--teal-glow);
     animation: status-pulse 2s ease-out infinite;
-  }
-  @keyframes status-pulse {
-    0% {
-      box-shadow: 0 0 0 0 rgba(80, 227, 194, 0.55);
-    }
-    70% {
-      box-shadow: 0 0 0 8px rgba(80, 227, 194, 0);
-    }
-    100% {
-      box-shadow: 0 0 0 0 rgba(80, 227, 194, 0);
-    }
   }
 
   .status-grid {
