@@ -514,6 +514,7 @@ h2 {
 hero {
   position: relative;
   min-height: 350px;
+  max-height: 65dvh;
   width: 100%;
   grid-area: hero;
   background: #1e1f50;

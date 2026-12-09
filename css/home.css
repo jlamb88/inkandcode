@@ -237,14 +237,6 @@ h3 {
   }
 } /*process close */
 
-/* ── SEO list rows — staggered 3 ───────────────────────────── */
-
-/* ── Custom-site points — staggered 4 ──────────────────────── */
-
-/* ── City strip items — staggered 8 ────────────────────────── */
-
-/* ── Platform logos — staggered 5 ──────────────────────────── */
-
 .regional {
   h2 {
     font-size: var(--fs-xxxl);
@@ -668,11 +660,11 @@ h3 {
   position: relative;
   width: 100dvw;
   margin-inline: auto;
-  margin-block: 2em;
+  margin-block: 1em;
   position: relative;
   width: 100%;
   background: var(--navy);
-  padding-block: 3em 2em;
+  padding-block: 2em 1.5em;
   overflow: hidden;
   .row {
     position: relative;
@@ -958,7 +950,7 @@ h3 {
 
 /* ─── 06 PLATFORMS ───────────────────────────────────────────────── */
 .platforms {
-  padding-block: 3em 2em;
+  padding-block: 1em;
   h2 {
     line-height: 28px;
     font-weight: 500;
@@ -971,8 +963,8 @@ h3 {
   }
   .platforms-lead {
     font-size: 1.8rem;
-    max-width: 58ch;
-    margin-bottom: 1.5em;
+    max-width: 70ch;
+    margin-bottom: 0.5em;
   }
   .platform-icons {
     display: flex;
@@ -981,7 +973,7 @@ h3 {
     width: 80%;
     margin: 0.3em auto;
     align-items: center;
-    gap: 0.5em;
+    gap: 0.6em;
     img {
       height: 60px;
       width: auto;
@@ -1100,7 +1092,7 @@ h3 {
     --body-padding: 1rem;
   }
   section {
-    margin-block-end: 12vw;
+    margin-block-end: 6vw;
   }
   main {
     background: linear-gradient(
@@ -1216,8 +1208,8 @@ h3 {
       box-shadow: 2px 2px 4px 2px #494564; */
       z-index: 10;
       img {
-        width: 125px;
-        height: 125px;
+        width: 85px;
+        height: 85px;
       }
       h2 {
         font-size: var(--fs-xxl);
@@ -1234,14 +1226,14 @@ h3 {
         flex-direction: column;
         .numbers {
           position: absolute;
-          left: 0;
+          left: 100px;
           top: 0;
-          margin-top: -0.2em;
+          margin-top: -0.4em;
           color: rgba(157, 162, 171, 0.5);
           font-family: "Cascadia Mono";
-          font-size: 172px;
+          font-size: 112px;
           font-style: normal;
-          font-weight: 600;
+          font-weight: 700;
           line-height: 150px; /* 76.531% */
           letter-spacing: -9.8px;
           background: var(
@@ -1258,7 +1250,11 @@ h3 {
           -webkit-text-fill-color: transparent;
         }
       }
-
+      .text {
+        h3 {
+          margin-inline: 0.5em 0;
+        }
+      }
       /* h3 {
         margin-inline-start: 20px;
         font-size: var(--fs-sm);
