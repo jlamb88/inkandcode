@@ -16,7 +16,14 @@
 }
 
 body {
-  background-color: var(--dark-blue);
+  background: linear-gradient(
+    180deg,
+    #313b5f 0%,
+    #1e1f50 10.4%,
+    #1e1f50 36%,
+    #4b5566 60%,
+    #e8eef1 80%
+  );
   color: var(--white);
   font-family: "Nunito", sans-serif;
   overflow-x: hidden;
@@ -24,7 +31,6 @@ body {
 
 /* ─── HERO ───────────────────────────────────────── */
 .hero {
-  position: relative;
   min-height: 50vh;
   display: flex;
   flex-direction: column;
@@ -36,7 +42,6 @@ body {
     #313b5f 80%,
     #4b5566 100%
   );
-  overflow: hidden;
 }
 
 /* grain overlay */
@@ -79,10 +84,10 @@ body {
   position: relative;
   z-index: 1;
   font-family: "Cascadia Mono", monospace;
-  font-size: 1.2rem;
+  font-size: var(--fs-sm);
   font-weight: 400;
   color: var(--teal);
-  letter-spacing: 0.15em;
+  letter-spacing: 0.1em;
   margin-bottom: 0.5em;
   display: flex;
   align-items: center;
@@ -100,7 +105,7 @@ body {
   position: relative;
   z-index: 1;
   font-family: "Raleway", sans-serif;
-  font-size: clamp(6rem, 18vw, 14rem);
+  font-size: clamp(6rem, 18vw, 12rem);
   font-weight: 800;
   line-height: 0.8;
   letter-spacing: -0.04em;
@@ -113,7 +118,7 @@ body {
 .hero-ctrl .outline {
   -webkit-text-stroke: 1.5px var(--white);
   color: transparent;
-  font-size: clamp(4rem, 14vw, 10rem);
+  font-size: clamp(6rem, 18vw, 12rem);
 }
 
 .headline {
@@ -181,9 +186,9 @@ section {
   padding-block: 2em;
 }
 
-.section-label {
+.section-eyebrow {
   font-family: "Cascadia Mono", monospace;
-  font-size: 1.2rem;
+  font-size: var(--fs-sm);
   color: var(--teal);
   letter-spacing: 0.2em;
   margin-bottom: 0.5em;
@@ -216,12 +221,9 @@ h2.section-title .outline {
 }
 
 p.body-text {
-  font-family: "Nunito", sans-serif;
-  font-size: 1.7rem;
   font-weight: 400;
-  line-height: 1.75;
+  line-height: 1.5;
   color: var(--light-gray);
-  max-width: 680px;
 }
 p.body-text + p.body-text {
   margin-top: 2rem;
@@ -337,7 +339,6 @@ p.body-text strong {
 
 /* ─── REGIONAL MAP SECTION ───────────────────────── */
 .regional-section {
-  background: linear-gradient(180deg, var(--navy) 0%, #22234f 100%);
   width: 100%;
   max-width: none;
   padding-inline: 7%;
@@ -363,7 +364,7 @@ p.body-text strong {
   border: 1px solid rgba(80, 227, 194, 0.15);
   border-radius: 8px;
   padding: 2.5rem 2.5rem 2rem;
-  background: rgba(80, 227, 194, 0.03);
+  background: rgba(80, 227, 194, 0.15);
   transition:
     border-color 0.25s,
     background 0.25s;
@@ -400,8 +401,8 @@ p.body-text strong {
   right: 8%;
   top: 8%;
   font-family: "Cascadia Mono", monospace;
-  font-size: 1.4rem;
-  color: rgba(80, 227, 194, 0.5);
+  font-size: var(--fs-base);
+  color: rgba(80, 227, 194, 0.75);
   margin-bottom: 0.8rem;
 }
 .city-name {
@@ -420,9 +421,8 @@ p.body-text strong {
 }
 .city-desc {
   font-family: "Nunito", sans-serif;
-  font-size: 1.35rem;
+  font-size: var(--fs-base);
   line-height: 1.6;
-  color: var(--slate-light);
 }
 .home-badge {
   position: absolute;
@@ -432,7 +432,7 @@ p.body-text strong {
   background: var(--teal);
   color: var(--navy);
   font-family: "Cascadia Mono", monospace;
-  font-size: 0.9rem;
+  font-size: var(--fs-base);
   font-weight: 700;
   padding: 0.3rem 0.9rem;
   border-radius: 4px;
@@ -464,8 +464,8 @@ p.body-text strong {
 
   .adv-watermark {
     position: absolute;
-    top: 4rem;
-    right: -5%;
+    top: 0.6em;
+    right: -10%;
     font-family: "Raleway", sans-serif;
     font-size: clamp(8rem, 12vw, 15rem);
     font-weight: 800;
@@ -499,7 +499,7 @@ p.body-text strong {
     align-items: start;
     padding-block: 3rem;
     border-bottom: 1px solid var(--weak-border-color);
-    gap: 2rem;
+    gap: 0.2em;
     transition: background 0.2s;
     position: relative;
   }
@@ -593,23 +593,18 @@ p.body-text strong {
 }
 
 .cta-btn {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 1.5rem;
-  padding: 1.4rem 3rem;
+  width: auto;
+  gap: 0.5em;
+  padding: 0.5em 0.8em;
   border: 1.5px solid var(--teal);
   border-radius: 4px;
   background: transparent;
   color: var(--teal);
   font-family: "Poppins", sans-serif;
-  font-size: 1.6rem;
+  font-size: var(--fs-base);
   font-weight: 600;
   letter-spacing: 0.05em;
   text-decoration: none;
-  cursor: pointer;
-  overflow: hidden;
-  transition: color 0.3s;
 }
 .cta-btn::before {
   content: "";
@@ -647,6 +642,9 @@ p.body-text strong {
   border-color: var(--teal);
 }
 
+#work {
+  display: none;
+}
 /* ─── SCROLL ANIMATIONS ──────────────────────────── */
 .reveal {
   opacity: 0;
@@ -662,10 +660,8 @@ p.body-text strong {
 
 /* ─── RESPONSIVE ─────────────────────────────────── */
 @media (min-width: 900px) {
-  hero {
-    .hero-eyebrow {
-      font-size: 1.6rem;
-    }
+  .section-eyebrow {
+    font-size: var(--fs-sm);
   }
 
   .manifesto-inner,

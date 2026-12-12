@@ -1099,6 +1099,9 @@ hero {
     height: 70%;
     .hero-img {
       height: 100%;
+      width: 100%;
+      max-height: 100%;
+      object-fit: fill;
     }
     .hero-text {
       .row {
@@ -1231,12 +1234,14 @@ hero {
   .quote-splash {
     font-size: 48px;
     line-height: 44px;
-    height: 300px;
     padding-block: 1.5em 0;
+    height: 40dvh;
     .waves {
       position: absolute;
       width: 100%;
+      height: 200%;
       transform: scaleY(0.6);
+      bottom: -75%;
     }
   }
   .SEO {
