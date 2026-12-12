@@ -1,3 +1,6 @@
+@import "./reset.css";
+@import "./load.css";
+
 :root {
   --navy: #1e1f50;
   --navy-deep: #2b3457;

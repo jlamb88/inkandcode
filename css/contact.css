@@ -1,3 +1,6 @@
+@import "./reset.css";
+@import "./load.css";
+
 /* ═══════════════════════════════════════════════════════════════════
    INK & CODE — Contact Page  |  contact.css
    Full-viewport two-column desktop / stacked mobile
@@ -376,3 +379,90 @@ a.contact-detail-row:hover .detail-val {
     width: 90%;
   }
 } /*close desktop res */
+
+/* ── More about working with us (below the two panels) ─────────── */
+.contact-more {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4.8rem;
+  padding: 6.4rem 7vw;
+  background: #f4f4f2;
+  color: #4b5566;
+  font-family: "Nunito", sans-serif;
+  font-size: 1.7rem;
+  line-height: 1.6;
+}
+.contact-more h2 {
+  margin: 0 0 1.6rem;
+  font-family: "Raleway", sans-serif;
+  font-size: clamp(2.6rem, 3vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: #1e1f50;
+}
+.contact-more h2 .slash { color: #50e3c2; }
+.contact-more h3 {
+  margin: 0 0 0.4rem;
+  font-family: "Raleway", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e1f50;
+}
+.contact-more p { margin: 0 0 1.6rem; }
+.contact-more__label {
+  margin-top: 3.2rem !important;
+  font-family: "Cascadia Mono", monospace;
+  font-size: 1.3rem;
+  letter-spacing: 0.2em;
+  color: #0f5b8e;
+}
+.contact-more__col > .contact-more__label:first-child { margin-top: 0 !important; }
+.contact-more__steps,
+.contact-more__cities,
+.contact-more__services {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.contact-more__steps li {
+  padding: 1.6rem 0;
+  border-top: 1px solid rgba(30, 31, 80, 0.1);
+}
+.contact-more__steps li p { margin: 0; }
+.contact-more__num {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-family: "Cascadia Mono", monospace;
+  font-size: 1.4rem;
+  color: #0f5b8e;
+}
+.contact-more__cities {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem 2.4rem;
+  margin-bottom: 1.6rem;
+}
+.contact-more__services li { margin-bottom: 1rem; }
+.contact-more a {
+  color: #0f5b8e;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.contact-more a:hover { color: #1e1f50; }
+.contact-more a:focus-visible { outline: 2px solid #50e3c2; outline-offset: 3px; }
+.contact-more__tag {
+  margin-left: 0.6rem;
+  font-family: "Cascadia Mono", monospace;
+  font-size: 1.1rem;
+  letter-spacing: 0.12em;
+  color: #9da2ab;
+}
+@media screen and (min-width: 900px) {
+  .contact-more {
+    grid-template-columns: 1fr 1fr;
+    gap: 6.4rem;
+  }
+}

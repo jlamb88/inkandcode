@@ -6,6 +6,7 @@
     <title>
       Ink &amp; Code | Savannah, GA — Web Design &amp; Digital Marketing
     </title>
+    <link rel="canonical" href="https://inkandcodestudio.com/savannah.html" />
     <meta
       name="description"
       content="Ink & Code serves Savannah, GA and the Coastal Empire. Custom web design, SEO, local content and branding for hospitality, logistics, creative and local businesses."
@@ -18,25 +19,34 @@
       rel="stylesheet"
     />
 
-    <link rel="preload" as="style" href="../css/reset.css" />
-    <link rel="stylesheet" href="./css/reset.css" />
-    <link
-      rel="preload"
-      href="./css/load.css"
-      as="style"
-      fetchpriority="high"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
-    />
-    <noscript><link rel="stylesheet" href="../css/load.css" /></noscript>
-    <link rel="stylesheet" href="./css/city.css" />
     <!-- Savannah-specific overrides -->
     <link rel="stylesheet" href="./css/savannah.css" />
 
     <script src="./components.js" type="module" defer></script>
     <script src="./index.js" type="module" defer></script>
+    <script type="application/ld+json">
+{
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Web Design in Savannah, GA",
+        "serviceType": "Web design and development",
+        "url": "https://inkandcodestudio.com/savannah.html",
+        "provider": {
+          "@type": "ProfessionalService",
+          "@id": "https://inkandcodestudio.com/#business",
+          "name": "Ink & Code Digital Studio",
+          "url": "https://inkandcodestudio.com/"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Savannah",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Georgia"
+          }
+        }
+      }
+    </script>
   </head>
 
   <body class="city-savannah">
@@ -51,7 +61,7 @@
 
       <div class="hero-text">
         <p class="hero-pre">We operate in</p>
-        <h1 class="hero-city">Savannah<span class="hero-comma">,</span></h1>
+        <h1 class="hero-city"><span class="sr-only">Web Design in </span>Savannah<span class="hero-comma">,</span><span class="sr-only"> GA</span></h1>
         <p class="hero-state">Georgia<span class="hero-slash">/</span></p>
         <div
           class="hero-identity"

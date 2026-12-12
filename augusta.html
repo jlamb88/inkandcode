@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ink & Code | Augusta, GA — Web Design</title>
+    <link rel="canonical" href="https://inkandcodestudio.com/augusta.html" />
     <meta
       name="description"
       content="Ink & Code serves Augusta, GA — from Broad Street corridor to Columbia County. Custom web design, local content, SEO, and branding for CSRA businesses."
@@ -16,25 +17,36 @@
       rel="stylesheet"
     />
 
-    <link rel="preload" as="style" href="../css/reset.css" />
-    <link rel="stylesheet" href="../css/reset.css" />
-    <link
-      rel="preload"
-      href="../css/load.css"
-      as="style"
-      fetchpriority="high"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
-    />
-    <noscript><link rel="stylesheet" href="../css/load.css" /></noscript>
-    <link rel="stylesheet" href="../css/city.css" />
+    
+    
     <!-- Augusta-specific overrides -->
-    <link rel="stylesheet" href="../css/augusta.css" />
+    <link rel="stylesheet" href="./css/augusta.css" />
 
     <script src="./components.js" type="module" defer></script>
     <script src="./index.js" type="module" defer></script>
+    <script type="application/ld+json">
+{
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Web Design in Augusta, GA",
+        "serviceType": "Web design and development",
+        "url": "https://inkandcodestudio.com/augusta.html",
+        "provider": {
+          "@type": "ProfessionalService",
+          "@id": "https://inkandcodestudio.com/#business",
+          "name": "Ink & Code Digital Studio",
+          "url": "https://inkandcodestudio.com/"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Augusta",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Georgia"
+          }
+        }
+      }
+    </script>
   </head>
 
   <body class="city-augusta">
@@ -49,7 +61,7 @@
 
       <div class="hero-text">
         <p class="hero-pre">We operate in</p>
-        <h1 class="hero-city">Augusta<span class="hero-comma">,</span></h1>
+        <h1 class="hero-city"><span class="sr-only">Web Design in </span>Augusta<span class="hero-comma">,</span><span class="sr-only"> GA</span></h1>
         <p class="hero-state">Georgia<span class="hero-slash">/</span></p>
         <div
           class="hero-identity"

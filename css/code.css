@@ -1,3 +1,6 @@
+@import "./reset.css";
+@import "./load.css";
+
 :root {
   --launch: #f43068;
   --liftoff: #2c96de;

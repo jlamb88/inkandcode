@@ -4,27 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ink & Code | Design Services</title>
+    <link rel="canonical" href="https://inkandcodestudio.com/ink.html" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Raleway:wght@100..900&family=Caveat:wght@400..700&family=Orbit&family=Cascadia+Mono:wght@200..700&display=swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="style" href="./css/reset.css" />
-    <link rel="stylesheet" href="./css/reset.css" />
-    <link
-      rel="preload"
-      href="./css/load.css"
-      as="style"
-      fetchpriority="high"
-      onload="
-        this.onload = null;
-        this.rel = 'stylesheet';
-      "
-    />
-    <noscript><link rel="stylesheet" href="./css/load.css" /></noscript>
     <link rel="stylesheet" href="./css/ink.css" />
-    <link rel="preload" as="image" href="./assets/ink/design-hero.svg" />
+    <link rel="preload" as="image" href="/assets/ink/design-hero.svg" />
     <script
       src="./components.js"
       type="module"
@@ -55,7 +43,7 @@
           <img
             class="hero-img"
             fetchpriority="high"
-            src="../assets/ink/design-hero.svg"
+            src="/assets/ink/design-hero.svg"
             alt=""
           />
         </div>
@@ -65,7 +53,7 @@
       <img
         class="img-overlay"
         fetchpriority="high"
-        src="../assets/ink/spirals.svg"
+        src="/assets/ink/spirals.svg"
         alt=""
       />
       <div class="grain-overlay" aria-hidden="true"></div>
@@ -152,7 +140,7 @@
         <!-- watermark logo -->
         <div class="watermark-wrap" aria-hidden="true">
           <svg class="watermark" loading="lazy" decoding="async">
-            <use href="../assets/logos.svg#watermark" />
+            <use href="/assets/logos.svg#watermark" />
           </svg>
         </div>
       </section>
@@ -173,14 +161,14 @@
         <img
           class="band-waves"
           loading="lazy"
-          src="../assets/wavesObliqPurple.svg"
+          src="/assets/wavesObliqPurple.svg"
           alt=""
         />
         <div class="band-overlay-wrap">
           <img
             class="band-overlay"
             loading="lazy"
-            src="../assets/ink/overlay.svg"
+            src="/assets/ink/overlay.svg"
             alt=""
           />
         </div>
@@ -274,17 +262,17 @@
           <picture>
             <source
               media="(min-width: 601px)"
-              srcset="../assets/ink/design-desk-lg.png"
+              srcset="/assets/ink/design-desk-lg.png"
             />
             <source
               media="(max-width: 600px)"
-              srcset="../assets/ink/design-desk-sm.png"
+              srcset="/assets/ink/design-desk-sm.png"
             />
             <img
               class="window-image"
               width="1600"
               height="900"
-              src="../assets/ink/design-desk-lg.png"
+              src="/assets/ink/design-desk-lg.png"
               alt="Design workspace"
             />
           </picture>

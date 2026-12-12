@@ -6,6 +6,7 @@ export default defineConfig({
     base: './',
     build: {
         outDir: 'dist',
+        assetsDir: 'static', // Vite's hashed bundles; images stay in public/assets
         emptyOutDir: true,
         rollupOptions: {
             input: {
@@ -30,6 +31,10 @@ export default defineConfig({
     plugins: [
         VitePWA({
             registerType: 'autoUpdate', // Automatically updates the SW when new content is deployed
+            workbox: {
+                // Let sitemap.xml and robots.txt load as real files instead of the app shell
+                navigateFallbackDenylist: [/\.xml$/, /\.txt$/],
+            },
             includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'mask-icon.svg'],
             manifest: {
                 "id": "/",

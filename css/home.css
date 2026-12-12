@@ -1,3 +1,6 @@
+@import "./reset.css";
+@import "./load.css";
+
 :root {
   --bg: #f4f4f2;
   --surface: #ffffff;
