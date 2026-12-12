@@ -97,62 +97,6 @@ h3 {
   user-select: none;
 }
 
-.cta-btn {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-  height: 40px;
-  width: 60%;
-  padding-inline: 0.75em 2.5em;
-  margin-block: 1em;
-  font-size: 1.6rem;
-  font-weight: 700;
-  border-radius: 24px;
-  background-color: var(--white);
-  box-shadow: 2px 2px 4px 0px #8a7093;
-  overflow: hidden;
-  cursor: pointer;
-  transition:
-    color 0.3s ease,
-    var(--light-text-color) 0.3s ease;
-  .button-text {
-    position: relative;
-    text-wrap: nowrap;
-    color: var(--dark-green);
-    margin-inline-end: 1.5em;
-    margin-block: auto;
-    z-index: 10;
-  }
-}
-.ellipse-overlay {
-  position: absolute;
-  right: 0px;
-  top: 0;
-  height: 100%;
-  width: 40px;
-  padding-inline-end: 10px;
-  background-color: var(--teal);
-  color: var(--dark-green);
-  font-size: 2.4rem;
-  font-weight: 400;
-  border-radius: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  transition: all 0.2s ease;
-  z-index: 1;
-}
-
-@media (hover: hover) {
-  .cta-btn:hover .ellipse-overlay {
-    width: 100%;
-  }
-  .cta-btn:hover .button-text {
-    color: var(--navy);
-  }
-}
-
 .process {
   margin-block: 4em 1em;
   animation: fadeUp linear both;
@@ -236,14 +180,6 @@ h3 {
     }
   }
 } /*process close */
-
-/* ── SEO list rows — staggered 3 ───────────────────────────── */
-
-/* ── Custom-site points — staggered 4 ──────────────────────── */
-
-/* ── City strip items — staggered 8 ────────────────────────── */
-
-/* ── Platform logos — staggered 5 ──────────────────────────── */
 
 .regional {
   h2 {
@@ -668,11 +604,11 @@ h3 {
   position: relative;
   width: 100dvw;
   margin-inline: auto;
-  margin-block: 2em;
+  margin-block: 1em;
   position: relative;
   width: 100%;
   background: var(--navy);
-  padding-block: 3em 2em;
+  padding-block: 2em 1.5em;
   overflow: hidden;
   .row {
     position: relative;
@@ -958,7 +894,7 @@ h3 {
 
 /* ─── 06 PLATFORMS ───────────────────────────────────────────────── */
 .platforms {
-  padding-block: 3em 2em;
+  padding-block: 1em;
   h2 {
     line-height: 28px;
     font-weight: 500;
@@ -971,8 +907,8 @@ h3 {
   }
   .platforms-lead {
     font-size: 1.8rem;
-    max-width: 58ch;
-    margin-bottom: 1.5em;
+    max-width: 70ch;
+    margin-bottom: 0.5em;
   }
   .platform-icons {
     display: flex;
@@ -981,7 +917,7 @@ h3 {
     width: 80%;
     margin: 0.3em auto;
     align-items: center;
-    gap: 0.5em;
+    gap: 0.6em;
     img {
       height: 60px;
       width: auto;
@@ -1100,7 +1036,7 @@ h3 {
     --body-padding: 1rem;
   }
   section {
-    margin-block-end: 12vw;
+    margin-block-end: 10vw;
   }
   main {
     background: linear-gradient(
@@ -1216,8 +1152,8 @@ h3 {
       box-shadow: 2px 2px 4px 2px #494564; */
       z-index: 10;
       img {
-        width: 125px;
-        height: 125px;
+        width: 85px;
+        height: 85px;
       }
       h2 {
         font-size: var(--fs-xxl);
@@ -1234,14 +1170,14 @@ h3 {
         flex-direction: column;
         .numbers {
           position: absolute;
-          left: 0;
+          left: 100px;
           top: 0;
-          margin-top: -0.2em;
+          margin-top: -0.4em;
           color: rgba(157, 162, 171, 0.5);
           font-family: "Cascadia Mono";
-          font-size: 172px;
+          font-size: 112px;
           font-style: normal;
-          font-weight: 600;
+          font-weight: 700;
           line-height: 150px; /* 76.531% */
           letter-spacing: -9.8px;
           background: var(
@@ -1258,7 +1194,11 @@ h3 {
           -webkit-text-fill-color: transparent;
         }
       }
-
+      .text {
+        h3 {
+          margin-inline: 0.5em 0;
+        }
+      }
       /* h3 {
         margin-inline-start: 20px;
         font-size: var(--fs-sm);
@@ -1404,19 +1344,19 @@ h3 {
       font-size: var(--fs-base);
     }
     .seo-item {
-      padding-block: 2em;
+      padding-block: 1em;
       margin-inline: 3em;
     }
     .seo-num {
       font-size: var(--fs-base);
     }
     .seo-text {
-      font-size: var(--fs-lg);
+      font-size: var(--fs-md);
       color: var(--dark-text-color);
       .slash-teal {
         margin-inline: 0.3em;
         font-family: Poppins;
-        font-size: var(--fs-lg);
+        font-size: var(--fs-md);
       }
     }
     .cta-btn {

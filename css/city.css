@@ -195,59 +195,6 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
-/* ─── CTA Buttons ───────────────────────────────────────────────── */
-.cta-btn {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  max-width: 100%;
-  min-height: 48px;
-  padding-inline: 1em 3em;
-  padding-block: 0.75em;
-  margin-block: 1.6em 0;
-  font-family: "Poppins", sans-serif;
-  font-size: 1.6rem;
-  font-weight: 700;
-  border-radius: 24px;
-  background: var(--lightest-gray);
-  box-shadow: 2px 2px 12px rgba(30, 31, 80, 0.2);
-  overflow: hidden;
-  cursor: pointer;
-  text-decoration: none;
-}
-.cta-btn .button-text {
-  white-space: nowrap;
-  color: var(--navy);
-  margin-inline-end: 1.5em;
-  z-index: 10;
-  transition: color 0.25s;
-}
-.ellipse-overlay {
-  position: absolute;
-  right: 0;
-  top: 0;
-  height: 100%;
-  width: 52px;
-  padding-inline-end: 14px;
-  background: var(--teal);
-  color: var(--navy);
-  font-size: 2rem;
-  border-radius: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  transition: width 0.22s ease;
-  z-index: 1;
-}
-@media (hover: hover) {
-  .cta-btn:hover .ellipse-overlay {
-    width: 100%;
-  }
-  .cta-btn:hover .button-text {
-    color: var(--navy);
-  }
-}
-
 /* Teal outline — for dark sections */
 .cta-btn--teal {
   background: transparent;
@@ -352,7 +299,7 @@ body {
 .city-area-code {
   position: absolute;
   right: 10px;
-  transform: translateY(-50%);
+  top: 5%;
   font-family: "Raleway", sans-serif;
   font-weight: 800;
   font-size: clamp(6rem, 30vw, 18rem);
@@ -501,7 +448,7 @@ section {
   padding-top: 2.4rem; /* clears the absolute .city-eyebrow */
 }
 .intro-left h2 {
-  font-size: clamp(3.2rem, 6.5vw, 7.5rem);
+  font-size: var(--fs-h2);
   line-height: 36px;
 }
 .intro-right p {
@@ -656,12 +603,12 @@ section {
 .stats-band::before {
   content: var(--city-mark);
   position: absolute;
-  right: -2%;
-  top: 50%;
+  right: -1%;
+  top: 40%;
   transform: translateY(-50%);
   font-family: "Raleway", sans-serif;
   font-weight: 800;
-  font-size: clamp(10rem, 22vw, 28rem);
+  font-size: clamp(10rem, 16vw, 24rem);
   letter-spacing: -0.06em;
   color: rgba(255, 255, 255, 0.04);
   pointer-events: none;
@@ -669,6 +616,12 @@ section {
   line-height: 1;
 }
 
+.industries {
+  .section-watermark {
+    font-size: clamp(6rem, 10vw, 12rem);
+    right: auto;
+  }
+}
 /* ─── SERVICES LIST ─────────────────────────────────────────────── */
 .services-headline {
   font-size: clamp(3.2rem, 7vw, 7.5rem);
@@ -957,9 +910,9 @@ blockquote {
       top: calc(var(--wide-header-height, 72px) * -1);
     }
     .city-area-code {
-      right: -3%;
+      right: -1%;
       top: 30%;
-      font-size: clamp(14rem, 28vw, 22rem);
+      font-size: clamp(12rem, 20vw, 20rem);
     }
 
     .hero-text {
@@ -972,7 +925,7 @@ blockquote {
       font-size: 1.6rem;
     }
     .hero-city {
-      font-size: clamp(4.8rem, 5vw, 7.2rem); /* fallback = design-system h1 */
+      font-size: clamp(4.8rem, 10vw, 9.6rem); /* fallback = design-system h1 */
       line-height: 0.88;
     }
     .hero-state {
@@ -993,6 +946,11 @@ blockquote {
   p {
     line-height: 1.75;
   }
+
+  .cta-btn {
+    width: 30%;
+  }
+
   .outline-text,
   .stats-headline .outline-text,
   .dark-end .outline-text {
@@ -1004,7 +962,13 @@ blockquote {
   .industries-headline,
   .services-headline {
     margin-bottom: 0.5em;
-    line-height: 3.6rem;
+    line-height: 5.4rem;
+  }
+  .industries-headline {
+    color: var(--dark-gray);
+    .outline-text {
+      color: transparent;
+    }
   }
   .industries-intro,
   .services-intro {
