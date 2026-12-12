@@ -2,3 +2,4 @@ node_modules
 dist/
 .env
 _backup_before_css_fix/
+_backup_before_seo_fix/
