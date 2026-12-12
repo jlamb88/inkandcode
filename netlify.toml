@@ -1,0 +1,27 @@
+# 1. Build Settings
+[build]
+  command = "npm run build"   # Runs 'vite build' to minify HTML, CSS, and JS
+  publish = "dist"            # Vite's default output directory
+
+[build.environment]
+  NODE_VERSION = "22"
+  
+# 2. Asset Caching: only Vite's content-hashed bundles in /static/ are immutable
+[[headers]]
+  for = "/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# 3. Security Headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# 4. Local Development (Optional, for `netlify dev`)
+[dev]
+  command = "npm run dev"
+  targetPort = 5173           # Vite's default dev server port
+  port = 8888                 # Port Netlify CLI serves on
