@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>
       Ink &amp; Code | Greenville, SC — Web Design &amp; Digital Marketing
     </title>
@@ -11,6 +12,18 @@
       name="description"
       content="Ink & Code serves Greenville, SC and the Upstate. Custom web design, SEO, local content and branding for businesses from Main Street to Travelers Rest."
     />
+
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-W8GNVZ4L"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,7 +38,7 @@
     <script src="./components.js" type="module" defer></script>
     <script src="./index.js" type="module" defer></script>
     <script type="application/ld+json">
-{
+      {
         "@context": "https://schema.org",
         "@type": "Service",
         "name": "Web Design in Greenville, SC",
@@ -61,7 +74,12 @@
 
       <div class="hero-text">
         <p class="hero-pre">We operate in</p>
-        <h1 class="hero-city"><span class="sr-only">Web Design in </span>Greenville<span class="hero-comma">,</span><span class="sr-only"> SC</span></h1>
+        <h1 class="hero-city">
+          <span class="sr-only">Web Design in </span>Greenville<span
+            class="hero-comma"
+            >,</span
+          ><span class="sr-only"> SC</span>
+        </h1>
         <p class="hero-state">
           South Carolina<span class="hero-slash">/</span>
         </p>

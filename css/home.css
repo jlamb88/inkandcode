@@ -21,6 +21,10 @@
   --white: #ededed;
 }
 
+/* * {
+  border: 1px solid red;
+} */
+
 h3 {
   font-family: "Raleway", sans-serif;
   font-weight: 400;
@@ -1374,13 +1378,16 @@ h3 {
       line-height: 48px;
     }
     .sites-features {
-      flex-direction: column;
-      width: 80%;
-      margin-inline: 5em;
-      margin-block: 2em;
-    }
-    .cta-btn {
-      margin-inline: 5em;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 1.5em 2em;
+      border: 1px solid rgba(80, 227, 194, 0.15);
+      border-radius: 8px;
+      background: rgba(80, 227, 194, 0.04);
+      margin-bottom: 1.2em;
+      .cta-btn {
+        margin-inline: 5em;
+      }
     }
   } /* custom close */
 

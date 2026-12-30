@@ -274,7 +274,7 @@ header-comp .header.mobile-open .header-logo { opacity: 0; pointer-events: none;
 <header class="header">
   <div class="header-logo">
   <a href="/index.html" aria-label="Logo link to home page">
-    <svg aria-label="Ink&Code Logo" role="img" viewBox="0 0 367 91">
+    <svg aria-label="Ink&Code Logo" accesskey="h" role="img" viewBox="0 0 367 91">
       <use href="#logo" />
     </svg>
     </a>
@@ -466,7 +466,7 @@ class Footer extends HTMLElement {
     window.submitted = false;
     this.innerHTML = `
     <div class="footer-wrapper">
-      <img class="waves" src="../assets/wavesObliqPurple.svg" alt="" width="100%"
+      <img class="waves" src="/assets/wavesObliqPurple.svg" alt="" width="100%"
       />
       <section class="contact" id="contact">
         <div class="headline">
@@ -512,12 +512,12 @@ class Footer extends HTMLElement {
         <div class="social">
           <a href="https://www.facebook.com/people/InkCode-Digital-Studios/61595905455761/" target="_blank"
           rel="noreferrer">
-          <img src="../assets/facebook.svg" width="30px" alt="Facebook" role="button"/>
+          <img src="/assets/facebook.webp" width="30px" height="30px" alt="Facebook" role="button"/>
           </a>
-          <!-- <img src="../assets/instagram.svg" width="30px" alt="Instagram"/> -->
+          <!-- <img src="/assets/instagram.svg" width="30px" alt="Instagram"/> -->
           <a href="https://www.linkedin.com/company/ink-code-digital-studio/home" target="_blank"
           rel="noreferrer">
-          <img src="../assets/linkedIn.svg" width="30px" alt="Linked In" role="button"/>
+          <img src="/assets/linkedIn.webp" width="30px" height="30px" alt="Linked In" role="button"/>
           </a>
         </div>
         <nav class="nav-footer">
@@ -538,11 +538,11 @@ class Footer extends HTMLElement {
         </nav>
         <section class="contact-us">
           <div class="contact-row">
-            <img src="../assets/email.svg" width="30px" alt="" />
+            <img src="/assets/email.webp" width="30px" alt="" />
           <a href="mailto:info@inkandcodestudio.com">info@inkandcodestudio.com</a>
           </div>
           <div class="contact-row">
-            <img src="../assets/phone.svg" width="30px" alt="">
+            <img src="/assets/phone.webp" width="30px" alt="">
             <span>678-453-8505</span>
           </div>
         </section>
