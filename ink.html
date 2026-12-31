@@ -3,8 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ink & Code | Design Services</title>
+
+    <title>Branding &amp; Graphic Design in Atlanta | Ink &amp; Code</title>
+    <meta name="description" content="Logos, brand identity systems and graphic design from Ink &amp; Code, an Atlanta design studio working with businesses across the Southeast." />
     <link rel="canonical" href="https://inkandcodestudio.com/ink.html" />
+
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W8GNVZ4L"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,13 +22,18 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./css/ink.css" />
-    <link rel="preload" as="image" href="/assets/ink/design-hero.svg" />
+    <link rel="preload" as="image" fetchpriority="high" href="/assets/ink/design-hero.webp" />
+
     <script
       src="./components.js"
       type="module"
-      defer
-    ></script>
-    <script src="./index.js" type="module" defer></script>
+      defer>
+    </script>
+    <script 
+      src="./index.js"
+      type="module"
+      defer>
+    </script>
   </head>
 
   <body>
@@ -26,6 +41,7 @@
 
     <!-- ═══ HERO ══════════════════════════════════════════════════════ -->
     <hero class="hero" id="stopper">
+      <h1 class="sr-only">Ink: Brand &amp; Graphic Design in Atlanta</h1>
       <div class="section-eyebrow" aria-hidden="true">
         // ink.design → where ideas get inked
       </div>
@@ -40,12 +56,23 @@
           </div>
         </div>
         <div class="hero-image-wrap">
-          <img
-            class="hero-img"
-            fetchpriority="high"
-            src="/assets/ink/design-hero.svg"
-            alt=""
-          />
+          <picture>
+            <source
+              media="(max-width: 600px)"
+              width="600px"
+              srcset="/assets/ink/design-hero.webp"
+            />
+            <img
+              class="hero-img"
+              fetchpriority="high"
+              loading="eager"
+              decoding="async"
+              width="1800"
+              height="750"
+              alt="design books arranged on a desk"
+              src="/assets/ink/design-hero.webp"
+            />
+          </picture>
         </div>
       </div>
 
@@ -53,7 +80,7 @@
       <img
         class="img-overlay"
         fetchpriority="high"
-        src="/assets/ink/spirals.svg"
+        src="/assets/ink/spirals.webp"
         alt=""
       />
       <div class="grain-overlay" aria-hidden="true"></div>
@@ -82,7 +109,7 @@
             </p>
           </div>
         </div>
-        <a href="#contact" class="cta-btn" aria-role="button">
+        <a href="#contact" class="cta-btn" role="button">
           <span class="button-text">Start Your Journey</span>
           <span class="ellipse-overlay">&#x279C;</span>
         </a>
@@ -153,7 +180,7 @@
             Make Your Brand<br />
             <span class="outline-text">Unforgettable.</span>
           </h2>
-          <a href="#contact" class="cta-btn cta-btn--light" aria-role="button">
+          <a href="#contact" class="cta-btn cta-btn--light" role="button">
             <span class="button-text">Schedule Your Call</span>
             <span class="ellipse-overlay">&#x279C;</span>
           </a>
@@ -261,18 +288,14 @@
         <div class="span-window">
           <picture>
             <source
-              media="(min-width: 601px)"
-              srcset="/assets/ink/design-desk-lg.png"
-            />
-            <source
               media="(max-width: 600px)"
-              srcset="/assets/ink/design-desk-sm.png"
+              srcset="/assets/ink/design-desk-sm.webp"
             />
             <img
               class="window-image"
               width="1600"
               height="900"
-              src="/assets/ink/design-desk-lg.png"
+              src="/assets/ink/design-desk-lg.webp"
               alt="Design workspace"
             />
           </picture>
